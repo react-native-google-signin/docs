@@ -37,7 +37,7 @@
     "@signalwire/docusaurus-theme-llms-txt": "1.0.0-alpha.9",
     "@types/react": "19.3.3",
     "docusaurus-plugin-typedoc": "1.4.3",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "typedoc": "0.28.20",
     "typedoc-plugin-markdown": "4.14.1",
     "typescript": "6.0.3"
